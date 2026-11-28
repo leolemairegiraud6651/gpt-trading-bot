@@ -1,5 +1,5 @@
 {
-  "cash": 53.86096048281266,
+  "cash": 33.86096048281266,
   "positions": {
     "XBTEUR": {
       "entry": 54226.3,
@@ -8,6 +8,10 @@
     "XRPEUR": {
       "entry": 0.85961,
       "quantity": 23.173299519549566
+    },
+    "ETHEUR": {
+      "entry": 1507.53,
+      "quantity": 0.01321366738970369
     }
   },
   "history": [
@@ -298,9 +302,15 @@
       "action": "ACHAT",
       "crypto": "XRPEUR",
       "price": 0.85961
+    },
+    {
+      "date": "2026-11-28T16:59:37.168571+00:00",
+      "action": "ACHAT",
+      "crypto": "ETHEUR",
+      "price": 1507.53
     }
   ],
-  "estimated_value": 93.7,
-  "profit": -6.3,
-  "updated": "2026-11-28T15:58:12.589506+00:00"
+  "estimated_value": 93.65,
+  "profit": -6.35,
+  "updated": "2026-11-28T16:59:38.825287+00:00"
 }
