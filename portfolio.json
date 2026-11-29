@@ -1,17 +1,9 @@
 {
-  "cash": 33.35897560473174,
+  "cash": 72.8329293755759,
   "positions": {
     "ADAEUR": {
       "entry": 0.133079,
       "quantity": 149.68552513920304
-    },
-    "DOGEEUR": {
-      "entry": 0.0518623,
-      "quantity": 384.09403362365344
-    },
-    "ETHEUR": {
-      "entry": 1505.8,
-      "quantity": 0.013228848452649756
     }
   },
   "history": [
@@ -344,9 +336,21 @@
       "action": "ACHAT",
       "crypto": "ETHEUR",
       "price": 1505.8
+    },
+    {
+      "date": "2026-11-29T01:25:39.458840+00:00",
+      "action": "VENTE",
+      "crypto": "ETHEUR",
+      "price": 1500.65
+    },
+    {
+      "date": "2026-11-29T01:25:40.189769+00:00",
+      "action": "VENTE",
+      "crypto": "DOGEEUR",
+      "price": 0.0514994
     }
   ],
-  "estimated_value": 93.14,
-  "profit": -6.86,
-  "updated": "2026-11-28T23:53:36.796942+00:00"
+  "estimated_value": 92.68,
+  "profit": -7.32,
+  "updated": "2026-11-29T01:25:40.328190+00:00"
 }
