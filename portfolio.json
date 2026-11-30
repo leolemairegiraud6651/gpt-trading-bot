@@ -1,6 +1,19 @@
 {
-  "cash": 91.08716367217215,
-  "positions": {},
+  "cash": 31.087163672172153,
+  "positions": {
+    "ETHEUR": {
+      "entry": 1511.75,
+      "quantity": 0.013176781875310073
+    },
+    "SOLEUR": {
+      "entry": 65.59,
+      "quantity": 0.3037048330538192
+    },
+    "XRPEUR": {
+      "entry": 0.85729,
+      "quantity": 23.23601115141901
+    }
+  },
   "history": [
     {
       "date": "2026-11-25T20:19:26.553360+00:00",
@@ -493,9 +506,27 @@
       "action": "VENTE",
       "crypto": "SUIEUR",
       "price": 0.5975
+    },
+    {
+      "date": "2026-11-30T22:13:37.065342+00:00",
+      "action": "ACHAT",
+      "crypto": "ETHEUR",
+      "price": 1511.75
+    },
+    {
+      "date": "2026-11-30T22:13:37.423724+00:00",
+      "action": "ACHAT",
+      "crypto": "SOLEUR",
+      "price": 65.59
+    },
+    {
+      "date": "2026-11-30T22:13:37.608828+00:00",
+      "action": "ACHAT",
+      "crypto": "XRPEUR",
+      "price": 0.85729
     }
   ],
-  "estimated_value": 91.09,
-  "profit": -8.91,
-  "updated": "2026-11-30T20:59:12.210249+00:00"
+  "estimated_value": 90.85,
+  "profit": -9.15,
+  "updated": "2026-11-30T22:13:38.623638+00:00"
 }
