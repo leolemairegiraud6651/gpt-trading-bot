@@ -1,10 +1,6 @@
 {
-  "cash": 51.879820376565775,
+  "cash": 71.98454062578696,
   "positions": {
-    "DOTEUR": {
-      "entry": 0.5778,
-      "quantity": 34.47559709241953
-    },
     "DOGEEUR": {
       "entry": 0.0533846,
       "quantity": 373.14131790816083
@@ -454,9 +450,15 @@
       "action": "ACHAT",
       "crypto": "DOGEEUR",
       "price": 0.0533846
+    },
+    {
+      "date": "2026-11-30T14:36:31.514177+00:00",
+      "action": "VENTE",
+      "crypto": "DOTEUR",
+      "price": 0.5855
     }
   ],
-  "estimated_value": 91.87,
-  "profit": -8.13,
-  "updated": "2026-11-30T12:18:26.792142+00:00"
+  "estimated_value": 91.81,
+  "profit": -8.19,
+  "updated": "2026-11-30T14:36:31.876719+00:00"
 }
