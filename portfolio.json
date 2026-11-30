@@ -1,19 +1,6 @@
 {
-  "cash": 31.71370048387338,
-  "positions": {
-    "DOTEUR": {
-      "entry": 0.5905,
-      "quantity": 33.73412362404742
-    },
-    "AVAXEUR": {
-      "entry": 5.904,
-      "quantity": 3.373983739837399
-    },
-    "SUIEUR": {
-      "entry": 0.5983,
-      "quantity": 33.29433394618084
-    }
-  },
+  "cash": 91.08716367217215,
+  "positions": {},
   "history": [
     {
       "date": "2026-11-25T20:19:26.553360+00:00",
@@ -488,9 +475,27 @@
       "action": "ACHAT",
       "crypto": "SUIEUR",
       "price": 0.5983
+    },
+    {
+      "date": "2026-11-30T20:59:11.760192+00:00",
+      "action": "VENTE",
+      "crypto": "DOTEUR",
+      "price": 0.5888
+    },
+    {
+      "date": "2026-11-30T20:59:11.895227+00:00",
+      "action": "VENTE",
+      "crypto": "AVAXEUR",
+      "price": 5.885
+    },
+    {
+      "date": "2026-11-30T20:59:12.210214+00:00",
+      "action": "VENTE",
+      "crypto": "SUIEUR",
+      "price": 0.5975
     }
   ],
-  "estimated_value": 91.14,
-  "profit": -8.86,
-  "updated": "2026-11-30T19:26:44.364641+00:00"
+  "estimated_value": 91.09,
+  "profit": -8.91,
+  "updated": "2026-11-30T20:59:12.210249+00:00"
 }
