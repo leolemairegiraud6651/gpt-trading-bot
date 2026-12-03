@@ -1,19 +1,6 @@
 {
-  "cash": 29.050680840178913,
-  "positions": {
-    "ETHEUR": {
-      "entry": 1491.41,
-      "quantity": 0.013356488155503853
-    },
-    "SOLEUR": {
-      "entry": 63.25,
-      "quantity": 0.3149407114624506
-    },
-    "DOTEUR": {
-      "entry": 0.5973,
-      "quantity": 33.350075339025615
-    }
-  },
+  "cash": 88.55118945241753,
+  "positions": {},
   "history": [
     {
       "date": "2026-11-25T20:19:26.553360+00:00",
@@ -680,9 +667,27 @@
       "action": "ACHAT",
       "crypto": "DOTEUR",
       "price": 0.5973
+    },
+    {
+      "date": "2026-12-03T21:14:39.732551+00:00",
+      "action": "VENTE",
+      "crypto": "ETHEUR",
+      "price": 1492.73
+    },
+    {
+      "date": "2026-12-03T21:14:39.920794+00:00",
+      "action": "VENTE",
+      "crypto": "SOLEUR",
+      "price": 63.15
+    },
+    {
+      "date": "2026-12-03T21:14:40.821175+00:00",
+      "action": "VENTE",
+      "crypto": "DOTEUR",
+      "price": 0.5971
     }
   ],
-  "estimated_value": 87.98,
-  "profit": -12.02,
-  "updated": "2026-12-03T19:13:00.154196+00:00"
+  "estimated_value": 88.55,
+  "profit": -11.45,
+  "updated": "2026-12-03T21:14:41.395905+00:00"
 }
