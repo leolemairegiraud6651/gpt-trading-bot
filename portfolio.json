@@ -1,14 +1,6 @@
 {
-  "cash": 22.413797910523996,
+  "cash": 61.77644351289738,
   "positions": {
-    "SOLEUR": {
-      "entry": 52.88,
-      "quantity": 0.3767019667170953
-    },
-    "XRPEUR": {
-      "entry": 0.67931,
-      "quantity": 29.323872753234905
-    },
     "DOTEUR": {
       "entry": 0.4609,
       "quantity": 43.21978737253201
@@ -848,9 +840,21 @@
       "action": "ACHAT",
       "crypto": "DOTEUR",
       "price": 0.4609
+    },
+    {
+      "date": "2026-12-05T23:54:25.862668+00:00",
+      "action": "VENTE",
+      "crypto": "SOLEUR",
+      "price": 52.15
+    },
+    {
+      "date": "2026-12-05T23:54:26.023145+00:00",
+      "action": "VENTE",
+      "crypto": "XRPEUR",
+      "price": 0.6778
     }
   ],
-  "estimated_value": 82.55,
-  "profit": -17.45,
-  "updated": "2026-12-05T22:56:06.699408+00:00"
+  "estimated_value": 82.03,
+  "profit": -17.97,
+  "updated": "2026-12-05T23:54:26.993920+00:00"
 }
