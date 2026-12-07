@@ -1,5 +1,5 @@
 {
-  "cash": 43.34837901975318,
+  "cash": 23.34837901975318,
   "positions": {
     "XBTEUR": {
       "entry": 43982.7,
@@ -8,6 +8,10 @@
     "XRPEUR": {
       "entry": 0.7343,
       "quantity": 27.12787688955468
+    },
+    "DOTEUR": {
+      "entry": 0.4803,
+      "quantity": 41.474078700811994
     }
   },
   "history": [
@@ -1042,9 +1046,15 @@
       "action": "ACHAT",
       "crypto": "XRPEUR",
       "price": 0.7343
+    },
+    {
+      "date": "2026-12-07T20:38:01.760353+00:00",
+      "action": "ACHAT",
+      "crypto": "DOTEUR",
+      "price": 0.4803
     }
   ],
-  "estimated_value": 83.19,
-  "profit": -16.81,
-  "updated": "2026-12-07T18:17:56.961113+00:00"
+  "estimated_value": 82.81,
+  "profit": -17.19,
+  "updated": "2026-12-07T20:38:02.356782+00:00"
 }
