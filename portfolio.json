@@ -1,5 +1,5 @@
 {
-  "cash": 42.39181853662818,
+  "cash": 22.39181853662818,
   "positions": {
     "XBTEUR": {
       "entry": 43755.4,
@@ -8,6 +8,10 @@
     "SOLEUR": {
       "entry": 55.32,
       "quantity": 0.36008676789587857
+    },
+    "ETHEUR": {
+      "entry": 1336.29,
+      "quantity": 0.014906943852008173
     }
   },
   "history": [
@@ -1102,9 +1106,15 @@
       "action": "VENTE",
       "crypto": "SUIEUR",
       "price": 0.5486
+    },
+    {
+      "date": "2026-12-08T11:11:44.792143+00:00",
+      "action": "ACHAT",
+      "crypto": "ETHEUR",
+      "price": 1336.29
     }
   ],
-  "estimated_value": 82.35,
-  "profit": -17.65,
-  "updated": "2026-12-08T09:24:37.588596+00:00"
+  "estimated_value": 82.17,
+  "profit": -17.83,
+  "updated": "2026-12-08T11:11:46.114550+00:00"
 }
