@@ -1,19 +1,6 @@
 {
-  "cash": 23.332333471510438,
-  "positions": {
-    "SOLEUR": {
-      "entry": 55.48,
-      "quantity": 0.35904830569574625
-    },
-    "XRPEUR": {
-      "entry": 0.75987,
-      "quantity": 26.215010462315924
-    },
-    "ADAEUR": {
-      "entry": 0.121391,
-      "quantity": 164.09783262350587
-    }
-  },
+  "cash": 82.39881896302249,
+  "positions": {},
   "history": [
     {
       "date": "2026-11-25T20:19:26.553360+00:00",
@@ -1208,9 +1195,27 @@
       "action": "ACHAT",
       "crypto": "ADAEUR",
       "price": 0.121391
+    },
+    {
+      "date": "2026-12-09T19:18:54.529426+00:00",
+      "action": "VENTE",
+      "crypto": "SOLEUR",
+      "price": 56.64
+    },
+    {
+      "date": "2026-12-09T19:18:54.650015+00:00",
+      "action": "VENTE",
+      "crypto": "XRPEUR",
+      "price": 0.73949
+    },
+    {
+      "date": "2026-12-09T19:18:54.758763+00:00",
+      "action": "VENTE",
+      "crypto": "ADAEUR",
+      "price": 0.119328
     }
   ],
-  "estimated_value": 82.89,
-  "profit": -17.11,
-  "updated": "2026-12-09T17:43:36.970516+00:00"
+  "estimated_value": 82.4,
+  "profit": -17.6,
+  "updated": "2026-12-09T19:18:55.282925+00:00"
 }
