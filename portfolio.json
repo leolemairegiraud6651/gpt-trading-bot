@@ -1,15 +1,6 @@
 {
-  "cash": 38.948855503848705,
-  "positions": {
-    "ETHEUR": {
-      "entry": 1365.88,
-      "quantity": 0.014584004451342725
-    },
-    "AVAXEUR": {
-      "entry": 5.291,
-      "quantity": 3.764883764883765
-    }
-  },
+  "cash": 78.05043844824493,
+  "positions": {},
   "history": [
     {
       "date": "2026-11-25T20:19:26.553360+00:00",
@@ -1342,9 +1333,21 @@
       "action": "VENTE",
       "crypto": "DOGEEUR",
       "price": 0.0441223
+    },
+    {
+      "date": "2026-12-10T23:37:17.420952+00:00",
+      "action": "VENTE",
+      "crypto": "ETHEUR",
+      "price": 1350.54
+    },
+    {
+      "date": "2026-12-10T23:37:18.720692+00:00",
+      "action": "VENTE",
+      "crypto": "AVAXEUR",
+      "price": 5.196
     }
   ],
-  "estimated_value": 78.55,
-  "profit": -21.45,
-  "updated": "2026-12-10T21:32:49.941587+00:00"
+  "estimated_value": 78.05,
+  "profit": -21.95,
+  "updated": "2026-12-10T23:37:19.190655+00:00"
 }
