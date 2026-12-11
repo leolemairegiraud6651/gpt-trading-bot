@@ -1,6 +1,11 @@
 {
-  "cash": 78.05043844824493,
-  "positions": {},
+  "cash": 58.05043844824493,
+  "positions": {
+    "DOTEUR": {
+      "entry": 0.5002,
+      "quantity": 39.82407037185126
+    }
+  },
   "history": [
     {
       "date": "2026-11-25T20:19:26.553360+00:00",
@@ -1345,9 +1350,15 @@
       "action": "VENTE",
       "crypto": "AVAXEUR",
       "price": 5.196
+    },
+    {
+      "date": "2026-12-11T01:55:31.505327+00:00",
+      "action": "ACHAT",
+      "crypto": "DOTEUR",
+      "price": 0.5002
     }
   ],
-  "estimated_value": 78.05,
-  "profit": -21.95,
-  "updated": "2026-12-10T23:37:19.190655+00:00"
+  "estimated_value": 77.97,
+  "profit": -22.03,
+  "updated": "2026-12-11T01:55:32.172363+00:00"
 }
