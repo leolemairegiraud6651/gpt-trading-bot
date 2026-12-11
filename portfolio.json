@@ -1,17 +1,17 @@
 {
-  "cash": 16.55148896676525,
+  "cash": 15.562872151383573,
   "positions": {
-    "DOTEUR": {
-      "entry": 0.5113,
-      "quantity": 38.95951496186193
+    "XRPEUR": {
+      "entry": 0.71582,
+      "quantity": 27.828224972758516
     },
-    "XBTEUR": {
-      "entry": 43521.3,
-      "quantity": 0.0004577069159239269
+    "ADAEUR": {
+      "entry": 0.116321,
+      "quantity": 171.2502471608738
     },
-    "ETHEUR": {
-      "entry": 1340.0,
-      "quantity": 0.014865671641791046
+    "AVAXEUR": {
+      "entry": 5.257,
+      "quantity": 3.789233403081606
     }
   },
   "history": [
@@ -1424,9 +1424,45 @@
       "action": "ACHAT",
       "crypto": "ETHEUR",
       "price": 1340.0
+    },
+    {
+      "date": "2026-12-11T21:23:31.991026+00:00",
+      "action": "VENTE",
+      "crypto": "XBTEUR",
+      "price": 43330.3
+    },
+    {
+      "date": "2026-12-11T21:23:32.177141+00:00",
+      "action": "VENTE",
+      "crypto": "ETHEUR",
+      "price": 1337.41
+    },
+    {
+      "date": "2026-12-11T21:23:32.582809+00:00",
+      "action": "ACHAT",
+      "crypto": "XRPEUR",
+      "price": 0.71582
+    },
+    {
+      "date": "2026-12-11T21:23:32.787025+00:00",
+      "action": "ACHAT",
+      "crypto": "ADAEUR",
+      "price": 0.116321
+    },
+    {
+      "date": "2026-12-11T21:23:33.197859+00:00",
+      "action": "VENTE",
+      "crypto": "DOTEUR",
+      "price": 0.5014
+    },
+    {
+      "date": "2026-12-11T21:23:33.379745+00:00",
+      "action": "ACHAT",
+      "crypto": "AVAXEUR",
+      "price": 5.257
     }
   ],
-  "estimated_value": 75.86,
-  "profit": -24.14,
-  "updated": "2026-12-11T19:40:07.800748+00:00"
+  "estimated_value": 75.32,
+  "profit": -24.68,
+  "updated": "2026-12-11T21:23:33.789615+00:00"
 }
