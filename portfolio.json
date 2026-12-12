@@ -1,14 +1,6 @@
 {
-  "cash": 15.348440707362286,
+  "cash": 55.90170764023537,
   "positions": {
-    "XRPEUR": {
-      "entry": 0.71582,
-      "quantity": 27.828224972758516
-    },
-    "AVAXEUR": {
-      "entry": 5.257,
-      "quantity": 3.789233403081606
-    },
     "LINKEUR": {
       "entry": 6.68548,
       "quantity": 2.979591592525892
@@ -1472,9 +1464,21 @@
       "action": "ACHAT",
       "crypto": "LINKEUR",
       "price": 6.68548
+    },
+    {
+      "date": "2026-12-12T09:37:31.644718+00:00",
+      "action": "VENTE",
+      "crypto": "XRPEUR",
+      "price": 0.72293
+    },
+    {
+      "date": "2026-12-12T09:37:32.400282+00:00",
+      "action": "VENTE",
+      "crypto": "AVAXEUR",
+      "price": 5.436
     }
   ],
-  "estimated_value": 76.14,
-  "profit": -23.86,
-  "updated": "2026-12-12T07:50:43.637062+00:00"
+  "estimated_value": 75.94,
+  "profit": -24.06,
+  "updated": "2026-12-12T09:37:32.814726+00:00"
 }
