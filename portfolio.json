@@ -1,5 +1,5 @@
 {
-  "cash": 31.723183761206087,
+  "cash": 11.723183761206087,
   "positions": {
     "DOTEUR": {
       "entry": 0.5163,
@@ -8,6 +8,10 @@
     "ADAEUR": {
       "entry": 0.115882,
       "quantity": 171.89900070761638
+    },
+    "SOLEUR": {
+      "entry": 53.72,
+      "quantity": 0.37081161578555477
     }
   },
   "history": [
@@ -1690,9 +1694,15 @@
       "action": "ACHAT",
       "crypto": "ADAEUR",
       "price": 0.115882
+    },
+    {
+      "date": "2026-12-14T06:02:38.964050+00:00",
+      "action": "ACHAT",
+      "crypto": "SOLEUR",
+      "price": 53.72
     }
   ],
-  "estimated_value": 71.86,
-  "profit": -28.14,
-  "updated": "2026-12-14T03:51:29.415083+00:00"
+  "estimated_value": 71.97,
+  "profit": -28.03,
+  "updated": "2026-12-14T06:02:40.502721+00:00"
 }
