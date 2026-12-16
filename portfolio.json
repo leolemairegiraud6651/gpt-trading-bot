@@ -1,9 +1,13 @@
 {
-  "cash": 47.91105829357798,
+  "cash": 27.91105829357798,
   "positions": {
     "AVAXEUR": {
       "entry": 5.244,
       "quantity": 3.79862700228833
+    },
+    "XBTEUR": {
+      "entry": 41147.2,
+      "quantity": 0.0004841155655791889
     }
   },
   "history": [
@@ -1848,9 +1852,15 @@
       "action": "ACHAT",
       "crypto": "AVAXEUR",
       "price": 5.244
+    },
+    {
+      "date": "2026-12-16T13:07:50.682060+00:00",
+      "action": "ACHAT",
+      "crypto": "XBTEUR",
+      "price": 41147.2
     }
   ],
-  "estimated_value": 67.9,
-  "profit": -32.1,
-  "updated": "2026-12-16T11:55:22.085908+00:00"
+  "estimated_value": 67.63,
+  "profit": -32.37,
+  "updated": "2026-12-16T13:07:52.647518+00:00"
 }
