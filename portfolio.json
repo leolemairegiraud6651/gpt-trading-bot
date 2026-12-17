@@ -1,11 +1,6 @@
 {
-  "cash": 49.7245960849158,
-  "positions": {
-    "XRPEUR": {
-      "entry": 0.71123,
-      "quantity": 28.007817443021246
-    }
-  },
+  "cash": 69.70327918433512,
+  "positions": {},
   "history": [
     {
       "date": "2026-11-25T20:19:26.553360+00:00",
@@ -1932,9 +1927,15 @@
       "action": "VENTE",
       "crypto": "ADAEUR",
       "price": 0.12011
+    },
+    {
+      "date": "2026-12-17T23:41:34.728113+00:00",
+      "action": "VENTE",
+      "crypto": "XRPEUR",
+      "price": 0.71619
     }
   ],
-  "estimated_value": 69.87,
-  "profit": -30.13,
-  "updated": "2026-12-17T22:44:51.416067+00:00"
+  "estimated_value": 69.7,
+  "profit": -30.3,
+  "updated": "2026-12-17T23:41:36.016900+00:00"
 }
