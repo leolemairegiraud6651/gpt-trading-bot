@@ -1,9 +1,17 @@
 {
-  "cash": 48.255632172482095,
+  "cash": 8.255632172482095,
   "positions": {
     "SUIEUR": {
       "entry": 0.5644,
       "quantity": 35.294117647058826
+    },
+    "XBTEUR": {
+      "entry": 44202.3,
+      "quantity": 0.00045065528264366336
+    },
+    "ADAEUR": {
+      "entry": 0.125081,
+      "quantity": 159.25680159256802
     }
   },
   "history": [
@@ -2172,9 +2180,21 @@
       "action": "ACHAT",
       "crypto": "SUIEUR",
       "price": 0.5644
+    },
+    {
+      "date": "2026-12-19T21:41:33.043598+00:00",
+      "action": "ACHAT",
+      "crypto": "XBTEUR",
+      "price": 44202.3
+    },
+    {
+      "date": "2026-12-19T21:41:33.950704+00:00",
+      "action": "ACHAT",
+      "crypto": "ADAEUR",
+      "price": 0.125081
     }
   ],
-  "estimated_value": 68.18,
-  "profit": -31.82,
-  "updated": "2026-12-19T20:44:47.699745+00:00"
+  "estimated_value": 68.07,
+  "profit": -31.93,
+  "updated": "2026-12-19T21:41:34.831570+00:00"
 }
