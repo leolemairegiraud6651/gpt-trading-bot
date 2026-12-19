@@ -1,17 +1,13 @@
 {
-  "cash": 7.810236125880323,
+  "cash": 30.22144727929523,
   "positions": {
-    "ETHEUR": {
-      "entry": 1373.71,
-      "quantity": 0.01450087718659688
-    },
-    "SUIEUR": {
-      "entry": 0.5357,
-      "quantity": 37.184991599776
-    },
     "AVAXEUR": {
       "entry": 5.632,
       "quantity": 3.536931818181819
+    },
+    "SOLEUR": {
+      "entry": 55.85,
+      "quantity": 0.3566696508504924
     }
   },
   "history": [
@@ -2060,9 +2056,27 @@
       "action": "ACHAT",
       "crypto": "AVAXEUR",
       "price": 5.632
+    },
+    {
+      "date": "2026-12-19T01:59:28.896635+00:00",
+      "action": "VENTE",
+      "crypto": "ETHEUR",
+      "price": 1467.89
+    },
+    {
+      "date": "2026-12-19T01:59:29.130286+00:00",
+      "action": "ACHAT",
+      "crypto": "SOLEUR",
+      "price": 55.85
+    },
+    {
+      "date": "2026-12-19T01:59:30.746361+00:00",
+      "action": "VENTE",
+      "crypto": "SUIEUR",
+      "price": 0.5727
     }
   ],
-  "estimated_value": 69.97,
-  "profit": -30.03,
-  "updated": "2026-12-19T01:09:25.354726+00:00"
+  "estimated_value": 70.58,
+  "profit": -29.42,
+  "updated": "2026-12-19T01:59:30.746400+00:00"
 }
