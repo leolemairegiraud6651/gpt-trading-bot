@@ -1,13 +1,9 @@
 {
-  "cash": 30.032272639345106,
+  "cash": 49.58940780561879,
   "positions": {
-    "DOGEEUR": {
-      "entry": 0.0468347,
-      "quantity": 425.32566665314397
-    },
-    "XRPEUR": {
-      "entry": 0.74903,
-      "quantity": 26.594395418074047
+    "XBTEUR": {
+      "entry": 44259.5,
+      "quantity": 0.00045007286571244594
     }
   },
   "history": [
@@ -2122,9 +2118,27 @@
       "action": "VENTE",
       "crypto": "LINKEUR",
       "price": 7.45458
+    },
+    {
+      "date": "2026-12-19T13:48:13.840867+00:00",
+      "action": "ACHAT",
+      "crypto": "XBTEUR",
+      "price": 44259.5
+    },
+    {
+      "date": "2026-12-19T13:48:14.395792+00:00",
+      "action": "VENTE",
+      "crypto": "XRPEUR",
+      "price": 0.74375
+    },
+    {
+      "date": "2026-12-19T13:48:15.252349+00:00",
+      "action": "VENTE",
+      "crypto": "DOGEEUR",
+      "price": 0.0468733
     }
   ],
-  "estimated_value": 69.67,
-  "profit": -30.33,
-  "updated": "2026-12-19T12:56:37.912469+00:00"
+  "estimated_value": 69.51,
+  "profit": -30.49,
+  "updated": "2026-12-19T13:48:15.422131+00:00"
 }
