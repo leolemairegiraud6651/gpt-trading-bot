@@ -1,10 +1,6 @@
 {
-  "cash": 10.304765413506086,
+  "cash": 10.31560204018469,
   "positions": {
-    "SOLEUR": {
-      "entry": 55.85,
-      "quantity": 0.3566696508504924
-    },
     "DOGEEUR": {
       "entry": 0.0468347,
       "quantity": 425.32566665314397
@@ -12,6 +8,10 @@
     "LINKEUR": {
       "entry": 7.50133,
       "quantity": 2.655529086175385
+    },
+    "XRPEUR": {
+      "entry": 0.74903,
+      "quantity": 26.594395418074047
     }
   },
   "history": [
@@ -2108,9 +2108,21 @@
       "action": "ACHAT",
       "crypto": "LINKEUR",
       "price": 7.50133
+    },
+    {
+      "date": "2026-12-19T11:42:59.987140+00:00",
+      "action": "VENTE",
+      "crypto": "SOLEUR",
+      "price": 56.33
+    },
+    {
+      "date": "2026-12-19T11:43:00.165539+00:00",
+      "action": "ACHAT",
+      "crypto": "XRPEUR",
+      "price": 0.74903
     }
   ],
-  "estimated_value": 70.29,
-  "profit": -29.71,
-  "updated": "2026-12-19T10:42:50.518425+00:00"
+  "estimated_value": 70.32,
+  "profit": -29.68,
+  "updated": "2026-12-19T11:43:01.242666+00:00"
 }
