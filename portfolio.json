@@ -1,6 +1,11 @@
 {
-  "cash": 66.6843092133674,
-  "positions": {},
+  "cash": 46.6843092133674,
+  "positions": {
+    "DOGEEUR": {
+      "entry": 0.046613,
+      "quantity": 427.3485937399438
+    }
+  },
   "history": [
     {
       "date": "2026-11-25T20:19:26.553360+00:00",
@@ -2221,9 +2226,15 @@
       "action": "VENTE",
       "crypto": "SUIEUR",
       "price": 0.5595
+    },
+    {
+      "date": "2026-12-20T07:01:34.198620+00:00",
+      "action": "ACHAT",
+      "crypto": "DOGEEUR",
+      "price": 0.046613
     }
   ],
-  "estimated_value": 66.68,
-  "profit": -33.32,
-  "updated": "2026-12-20T05:45:33.488708+00:00"
+  "estimated_value": 66.6,
+  "profit": -33.4,
+  "updated": "2026-12-20T07:01:34.433576+00:00"
 }
