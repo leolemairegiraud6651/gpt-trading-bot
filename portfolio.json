@@ -1,19 +1,6 @@
 {
-  "cash": 1.4398319497444447,
-  "positions": {
-    "LINKEUR": {
-      "entry": 7.11884,
-      "quantity": 2.798208696922533
-    },
-    "SUIEUR": {
-      "entry": 0.5205,
-      "quantity": 38.27089337175793
-    },
-    "XBTEUR": {
-      "entry": 42554.0,
-      "quantity": 0.0004681111058889882
-    }
-  },
+  "cash": 60.49784488561413,
+  "positions": {},
   "history": [
     {
       "date": "2026-11-25T20:19:26.553360+00:00",
@@ -2432,9 +2419,27 @@
       "action": "ACHAT",
       "crypto": "XBTEUR",
       "price": 42554.0
+    },
+    {
+      "date": "2026-12-22T14:12:40.347723+00:00",
+      "action": "VENTE",
+      "crypto": "XBTEUR",
+      "price": 42174.4
+    },
+    {
+      "date": "2026-12-22T14:12:41.306711+00:00",
+      "action": "VENTE",
+      "crypto": "LINKEUR",
+      "price": 7.07231
+    },
+    {
+      "date": "2026-12-22T14:12:42.157110+00:00",
+      "action": "VENTE",
+      "crypto": "SUIEUR",
+      "price": 0.5164
     }
   ],
-  "estimated_value": 60.9,
-  "profit": -39.1,
-  "updated": "2026-12-22T13:10:03.589129+00:00"
+  "estimated_value": 60.5,
+  "profit": -39.5,
+  "updated": "2026-12-22T14:12:42.157138+00:00"
 }
