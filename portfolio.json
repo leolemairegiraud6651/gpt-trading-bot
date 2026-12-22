@@ -1,5 +1,5 @@
 {
-  "cash": 2.702406560109438,
+  "cash": 2.5317387513592067,
   "positions": {
     "XBTEUR": {
       "entry": 42114.3,
@@ -9,9 +9,9 @@
       "entry": 1388.55,
       "quantity": 0.014345900399697529
     },
-    "SOLEUR": {
-      "entry": 54.17,
-      "quantity": 0.3677312165405206
+    "XRPEUR": {
+      "entry": 0.70461,
+      "quantity": 28.27095840252055
     }
   },
   "history": [
@@ -2384,9 +2384,21 @@
       "action": "ACHAT",
       "crypto": "SOLEUR",
       "price": 54.17
+    },
+    {
+      "date": "2026-12-22T03:00:23.075334+00:00",
+      "action": "VENTE",
+      "crypto": "SOLEUR",
+      "price": 54.14
+    },
+    {
+      "date": "2026-12-22T03:00:23.284019+00:00",
+      "action": "ACHAT",
+      "crypto": "XRPEUR",
+      "price": 0.70461
     }
   ],
-  "estimated_value": 62.39,
-  "profit": -37.61,
-  "updated": "2026-12-22T02:12:59.875458+00:00"
+  "estimated_value": 62.73,
+  "profit": -37.27,
+  "updated": "2026-12-22T03:00:24.659603+00:00"
 }
