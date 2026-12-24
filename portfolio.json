@@ -1,13 +1,9 @@
 {
-  "cash": 18.40251431113211,
+  "cash": 38.151154935375175,
   "positions": {
     "XBTEUR": {
       "entry": 44154.2,
       "quantity": 0.0004511462103265375
-    },
-    "LINKEUR": {
-      "entry": 7.38174,
-      "quantity": 2.69855074819758
     }
   },
   "history": [
@@ -2638,9 +2634,15 @@
       "action": "ACHAT",
       "crypto": "LINKEUR",
       "price": 7.38174
+    },
+    {
+      "date": "2026-12-24T14:58:43.165943+00:00",
+      "action": "VENTE",
+      "crypto": "LINKEUR",
+      "price": 7.34763
     }
   ],
-  "estimated_value": 58.72,
-  "profit": -41.28,
-  "updated": "2026-12-24T14:10:07.275265+00:00"
+  "estimated_value": 58.57,
+  "profit": -41.43,
+  "updated": "2026-12-24T14:58:43.701693+00:00"
 }
