@@ -1,10 +1,6 @@
 {
-  "cash": 17.685554886512733,
+  "cash": 37.71772045613298,
   "positions": {
-    "SOLEUR": {
-      "entry": 56.88,
-      "quantity": 0.350210970464135
-    },
     "DOTEUR": {
       "entry": 0.5241,
       "quantity": 38.00801373783629
@@ -2686,9 +2682,15 @@
       "action": "ACHAT",
       "crypto": "DOTEUR",
       "price": 0.5241
+    },
+    {
+      "date": "2026-12-25T13:59:22.453107+00:00",
+      "action": "VENTE",
+      "crypto": "SOLEUR",
+      "price": 57.43
     }
   ],
-  "estimated_value": 58.55,
-  "profit": -41.45,
-  "updated": "2026-12-25T13:00:35.678678+00:00"
+  "estimated_value": 57.94,
+  "profit": -42.06,
+  "updated": "2026-12-25T13:59:23.109808+00:00"
 }
