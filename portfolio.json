@@ -1,6 +1,11 @@
 {
-  "cash": 57.90631548761552,
-  "positions": {},
+  "cash": 37.90631548761552,
+  "positions": {
+    "XRPEUR": {
+      "entry": 0.76249,
+      "quantity": 26.124932786003754
+    }
+  },
   "history": [
     {
       "date": "2026-11-25T20:19:26.553360+00:00",
@@ -2689,9 +2694,15 @@
       "action": "VENTE",
       "crypto": "DOTEUR",
       "price": 0.5333
+    },
+    {
+      "date": "2026-12-25T19:50:15.200631+00:00",
+      "action": "ACHAT",
+      "crypto": "XRPEUR",
+      "price": 0.76249
     }
   ],
-  "estimated_value": 57.91,
-  "profit": -42.09,
-  "updated": "2026-12-25T18:56:18.392106+00:00"
+  "estimated_value": 57.83,
+  "profit": -42.17,
+  "updated": "2026-12-25T19:50:16.423378+00:00"
 }
