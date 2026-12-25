@@ -1,9 +1,13 @@
 {
-  "cash": 37.90631548761552,
+  "cash": 17.906315487615522,
   "positions": {
     "XRPEUR": {
       "entry": 0.76249,
       "quantity": 26.124932786003754
+    },
+    "LINKEUR": {
+      "entry": 7.34076,
+      "quantity": 2.7136154839553397
     }
   },
   "history": [
@@ -2700,9 +2704,15 @@
       "action": "ACHAT",
       "crypto": "XRPEUR",
       "price": 0.76249
+    },
+    {
+      "date": "2026-12-25T20:48:34.309753+00:00",
+      "action": "ACHAT",
+      "crypto": "LINKEUR",
+      "price": 7.34076
     }
   ],
-  "estimated_value": 57.83,
-  "profit": -42.17,
-  "updated": "2026-12-25T19:50:16.423378+00:00"
+  "estimated_value": 57.74,
+  "profit": -42.26,
+  "updated": "2026-12-25T20:48:35.195114+00:00"
 }
