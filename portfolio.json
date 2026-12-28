@@ -1,6 +1,15 @@
 {
-  "cash": 55.740155277271825,
-  "positions": {},
+  "cash": 15.740155277271825,
+  "positions": {
+    "XBTEUR": {
+      "entry": 45230.2,
+      "quantity": 0.0004404137058867748
+    },
+    "ADAEUR": {
+      "entry": 0.115517,
+      "quantity": 172.4421513716596
+    }
+  },
   "history": [
     {
       "date": "2026-11-25T20:19:26.553360+00:00",
@@ -2785,9 +2794,21 @@
       "action": "VENTE",
       "crypto": "LINKEUR",
       "price": 7.22019
+    },
+    {
+      "date": "2026-12-28T11:30:22.571253+00:00",
+      "action": "ACHAT",
+      "crypto": "XBTEUR",
+      "price": 45230.2
+    },
+    {
+      "date": "2026-12-28T11:30:22.798120+00:00",
+      "action": "ACHAT",
+      "crypto": "ADAEUR",
+      "price": 0.115517
     }
   ],
-  "estimated_value": 55.74,
-  "profit": -44.26,
-  "updated": "2026-12-28T02:52:02.021189+00:00"
+  "estimated_value": 55.58,
+  "profit": -44.42,
+  "updated": "2026-12-28T11:30:23.322734+00:00"
 }
