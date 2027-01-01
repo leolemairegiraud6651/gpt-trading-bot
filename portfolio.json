@@ -1,10 +1,6 @@
 {
-  "cash": 15.428537423388185,
+  "cash": 35.06354555709671,
   "positions": {
-    "XBTEUR": {
-      "entry": 47051.6,
-      "quantity": 0.0004233649865254317
-    },
     "ETHEUR": {
       "entry": 1536.58,
       "quantity": 0.01296385479441357
@@ -2914,9 +2910,15 @@
       "action": "ACHAT",
       "crypto": "ETHEUR",
       "price": 1536.58
+    },
+    {
+      "date": "2027-01-01T18:52:12.463912+00:00",
+      "action": "VENTE",
+      "crypto": "XBTEUR",
+      "price": 46564.7
     }
   ],
-  "estimated_value": 55.27,
-  "profit": -44.73,
-  "updated": "2027-01-01T11:05:37.759599+00:00"
+  "estimated_value": 54.95,
+  "profit": -45.05,
+  "updated": "2027-01-01T18:52:13.352842+00:00"
 }
